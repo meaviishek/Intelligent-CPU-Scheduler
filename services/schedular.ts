@@ -5,6 +5,9 @@ const COLORS = [
   '#06b6d4', '#3b82f6', '#6366f1', '#8b5cf6', '#d946ef', '#f43f5e'
 ];
 
+
+
+
 export const generateColor = (index: number): string => {
   return COLORS[index % COLORS.length];
 };
